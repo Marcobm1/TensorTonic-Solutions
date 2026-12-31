@@ -6,5 +6,5 @@ def manhattan_distance(x: list, y: list) -> float:
     """
     x = np.asarray(x, dtype=float)
     y = np.asarray(y, dtype=float)
-    return float(np.abs(x - y).sum())
+    return float(np.sum(np.abs(x - y)))
     pass
